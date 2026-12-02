@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796149505,
+  "generatedAt": 1796217006,
   "groups": {
     "big_tech": [
       "AAPL",
@@ -45,38 +45,38 @@
       "symbol": "AAPL",
       "companyName": "Apple Inc.",
       "group": "big_tech",
-      "price": 349.9,
+      "price": 351.19,
       "currency": "USD",
-      "dailyMove": -1.16,
-      "weeklyMove": 0.23,
-      "monthlyMove": 1.53,
-      "sixMonthMove": 12.78,
-      "ytdMove": 29.11,
-      "trendStrength": 1.79,
-      "volatility": 1.72,
-      "volPenalty": 5.2,
-      "distanceFromHigh": -2.41,
-      "distanceFromLow": 10.96,
+      "dailyMove": -0.79,
+      "weeklyMove": 0.6,
+      "monthlyMove": 1.9,
+      "sixMonthMove": 13.19,
+      "ytdMove": 29.59,
+      "trendStrength": 1.8,
+      "volatility": 1.71,
+      "volPenalty": 5.1,
+      "distanceFromHigh": -2.05,
+      "distanceFromLow": 11.37,
       "cusum": {
         "status": "no_change",
-        "upperStat": 4.438,
-        "lowerStat": -1.445,
-        "threshold": 6.231,
-        "baselineMean": 0.089,
-        "baselineStdev": 1.558
+        "upperStat": 4.441,
+        "lowerStat": -1.434,
+        "threshold": 6.239,
+        "baselineMean": 0.085,
+        "baselineStdev": 1.56
       },
       "expectedRange": {
         "horizonTradingDays": 21,
         "low": -5.9,
-        "high": 9.9,
+        "high": 9.8,
         "projectedMean": 2.0
       },
       "regimeProbabilities": {
-        "bull": 0.1048,
-        "neutral": 0.6003,
-        "bear": 0.2948
+        "bull": 0.1198,
+        "neutral": 0.6167,
+        "bear": 0.2635
       },
-      "score": 38,
+      "score": 39,
       "action": "AVOID",
       "risk": "Low",
       "confidence": "Medium",
@@ -87,42 +87,42 @@
         -1.6,
         2.67
       ],
-      "updatedAt": 1796149502
+      "updatedAt": 1796217004
     },
     "MSFT": {
       "symbol": "MSFT",
       "companyName": "Microsoft Corporation",
       "group": "big_tech",
-      "price": 475.35,
+      "price": 475.46,
       "currency": "USD",
-      "dailyMove": -2.43,
-      "weeklyMove": -3.48,
-      "monthlyMove": -8.92,
-      "sixMonthMove": 11.23,
-      "ytdMove": 0.51,
+      "dailyMove": -2.41,
+      "weeklyMove": -3.46,
+      "monthlyMove": -8.9,
+      "sixMonthMove": 11.26,
+      "ytdMove": 0.53,
       "trendStrength": -1.32,
       "volatility": 2.37,
       "volPenalty": 7.1,
-      "distanceFromHigh": -14.48,
+      "distanceFromHigh": -14.45,
       "distanceFromLow": 0.0,
       "cusum": {
         "status": "no_change",
-        "upperStat": 7.215,
-        "lowerStat": -2.689,
-        "threshold": 8.487,
-        "baselineMean": 0.04,
-        "baselineStdev": 2.122
+        "upperStat": 7.216,
+        "lowerStat": -2.679,
+        "threshold": 8.504,
+        "baselineMean": 0.037,
+        "baselineStdev": 2.126
       },
       "expectedRange": {
         "horizonTradingDays": 21,
         "low": -10.6,
         "high": 11.1,
-        "projectedMean": 0.3
+        "projectedMean": 0.2
       },
       "regimeProbabilities": {
-        "bull": 0.0088,
-        "neutral": 0.2913,
-        "bear": 0.6999
+        "bull": 0.0089,
+        "neutral": 0.2941,
+        "bear": 0.697
       },
       "score": 22,
       "action": "AVOID",
@@ -135,31 +135,31 @@
         -4.72,
         -1.09
       ],
-      "updatedAt": 1796149502
+      "updatedAt": 1796217004
     },
     "GOOGL": {
       "symbol": "GOOGL",
       "companyName": "Alphabet Inc.",
       "group": "big_tech",
-      "price": 300.52,
+      "price": 299.98,
       "currency": "USD",
-      "dailyMove": 1.82,
-      "weeklyMove": 6.53,
-      "monthlyMove": 7.39,
-      "sixMonthMove": -16.29,
-      "ytdMove": -4.64,
+      "dailyMove": 1.63,
+      "weeklyMove": 6.34,
+      "monthlyMove": 7.2,
+      "sixMonthMove": -16.44,
+      "ytdMove": -4.81,
       "trendStrength": -9.59,
       "volatility": 2.86,
       "volPenalty": 8.6,
-      "distanceFromHigh": -15.34,
-      "distanceFromLow": 13.28,
+      "distanceFromHigh": -15.49,
+      "distanceFromLow": 13.08,
       "cusum": {
         "status": "no_change",
-        "upperStat": 7.134,
-        "lowerStat": -5.305,
-        "threshold": 8.358,
-        "baselineMean": -0.03,
-        "baselineStdev": 2.09
+        "upperStat": 6.949,
+        "lowerStat": -5.287,
+        "threshold": 8.376,
+        "baselineMean": -0.032,
+        "baselineStdev": 2.094
       },
       "expectedRange": {
         "horizonTradingDays": 21,
@@ -168,9 +168,9 @@
         "projectedMean": 0.1
       },
       "regimeProbabilities": {
-        "bull": 0.4598,
-        "neutral": 0.4035,
-        "bear": 0.1368
+        "bull": 0.4554,
+        "neutral": 0.4058,
+        "bear": 0.1389
       },
       "score": 35,
       "action": "AVOID",
@@ -183,44 +183,44 @@
         -8.72,
         0.84
       ],
-      "updatedAt": 1796149502
+      "updatedAt": 1796217004
     },
     "AMZN": {
       "symbol": "AMZN",
       "companyName": "Amazon.com, Inc.",
       "group": "big_tech",
-      "price": 258.09,
+      "price": 262.48,
       "currency": "USD",
-      "dailyMove": -0.25,
-      "weeklyMove": 1.06,
-      "monthlyMove": 7.38,
-      "sixMonthMove": 3.23,
-      "ytdMove": 13.95,
-      "trendStrength": 1.56,
-      "volatility": 2.82,
+      "dailyMove": 1.45,
+      "weeklyMove": 2.78,
+      "monthlyMove": 9.21,
+      "sixMonthMove": 4.98,
+      "ytdMove": 15.89,
+      "trendStrength": 1.61,
+      "volatility": 2.83,
       "volPenalty": 8.5,
-      "distanceFromHigh": -4.72,
-      "distanceFromLow": 7.38,
+      "distanceFromHigh": -3.1,
+      "distanceFromLow": 9.21,
       "cusum": {
         "status": "no_change",
-        "upperStat": 5.974,
-        "lowerStat": -5.94,
-        "threshold": 8.473,
-        "baselineMean": 0.043,
-        "baselineStdev": 2.118
+        "upperStat": 5.971,
+        "lowerStat": -5.934,
+        "threshold": 8.492,
+        "baselineMean": 0.042,
+        "baselineStdev": 2.123
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -11.6,
-        "high": 14.2,
-        "projectedMean": 1.3
+        "low": -11.5,
+        "high": 14.4,
+        "projectedMean": 1.4
       },
       "regimeProbabilities": {
-        "bull": 0.2419,
-        "neutral": 0.5265,
-        "bear": 0.2315
+        "bull": 0.3074,
+        "neutral": 0.5161,
+        "bear": 0.1764
       },
-      "score": 39,
+      "score": 44,
       "action": "AVOID",
       "risk": "Moderate",
       "confidence": "Medium",
@@ -231,44 +231,44 @@
         -3.77,
         -1.26
       ],
-      "updatedAt": 1796149502
+      "updatedAt": 1796217004
     },
     "META": {
       "symbol": "META",
       "companyName": "Meta Platforms, Inc.",
       "group": "big_tech",
-      "price": 650.66,
+      "price": 647.97,
       "currency": "USD",
-      "dailyMove": 2.71,
-      "weeklyMove": 8.88,
-      "monthlyMove": 5.8,
-      "sixMonthMove": 4.44,
-      "ytdMove": 0.04,
-      "trendStrength": -7.52,
-      "volatility": 3.06,
-      "volPenalty": 9.2,
-      "distanceFromHigh": -16.32,
-      "distanceFromLow": 16.02,
+      "dailyMove": 2.29,
+      "weeklyMove": 8.43,
+      "monthlyMove": 5.36,
+      "sixMonthMove": 4.01,
+      "ytdMove": -0.38,
+      "trendStrength": -7.53,
+      "volatility": 3.04,
+      "volPenalty": 9.1,
+      "distanceFromHigh": -16.67,
+      "distanceFromLow": 15.54,
       "cusum": {
         "status": "no_change",
-        "upperStat": 7.201,
-        "lowerStat": -6.627,
-        "threshold": 10.594,
-        "baselineMean": 0.011,
-        "baselineStdev": 2.648
+        "upperStat": 6.786,
+        "lowerStat": -6.593,
+        "threshold": 10.614,
+        "baselineMean": 0.007,
+        "baselineStdev": 2.653
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -13.1,
-        "high": 14.9,
-        "projectedMean": 0.9
+        "low": -13.2,
+        "high": 14.7,
+        "projectedMean": 0.8
       },
       "regimeProbabilities": {
-        "bull": 0.3706,
-        "neutral": 0.5312,
-        "bear": 0.0982
+        "bull": 0.3539,
+        "neutral": 0.5419,
+        "bear": 0.1042
       },
-      "score": 33,
+      "score": 32,
       "action": "AVOID",
       "risk": "Moderate",
       "confidence": "Medium",
@@ -279,42 +279,42 @@
         -4.39,
         5.49
       ],
-      "updatedAt": 1796149502
+      "updatedAt": 1796217005
     },
     "NVDA": {
       "symbol": "NVDA",
       "companyName": "NVIDIA Corporation",
       "group": "semiconductors",
-      "price": 156.64,
+      "price": 156.67,
       "currency": "USD",
-      "dailyMove": 2.68,
-      "weeklyMove": -5.1,
-      "monthlyMove": -23.46,
-      "sixMonthMove": -27.06,
-      "ytdMove": -17.06,
+      "dailyMove": 2.7,
+      "weeklyMove": -5.08,
+      "monthlyMove": -23.44,
+      "sixMonthMove": -27.05,
+      "ytdMove": -17.04,
       "trendStrength": -17.56,
       "volatility": 8.53,
       "volPenalty": 25.6,
-      "distanceFromHigh": -34.53,
-      "distanceFromLow": 24.78,
+      "distanceFromHigh": -34.51,
+      "distanceFromLow": 24.81,
       "cusum": {
         "status": "upside_shift",
-        "upperStat": 30.246,
-        "lowerStat": -33.577,
-        "threshold": 9.273,
-        "baselineMean": 0.077,
-        "baselineStdev": 2.318
+        "upperStat": 30.248,
+        "lowerStat": -33.504,
+        "threshold": 9.291,
+        "baselineMean": 0.074,
+        "baselineStdev": 2.323
       },
       "expectedRange": {
         "horizonTradingDays": 21,
         "low": -39.2,
-        "high": 39.0,
-        "projectedMean": -0.1
+        "high": 38.9,
+        "projectedMean": -0.2
       },
       "regimeProbabilities": {
-        "bull": 0.3568,
-        "neutral": 0.3621,
-        "bear": 0.2811
+        "bull": 0.3571,
+        "neutral": 0.3622,
+        "bear": 0.2807
       },
       "score": 6,
       "action": "AVOID",
@@ -327,44 +327,44 @@
         -12.16,
         3.09
       ],
-      "updatedAt": 1796149502
+      "updatedAt": 1796217005
     },
     "AMD": {
       "symbol": "AMD",
       "companyName": "Advanced Micro Devices, Inc.",
       "group": "semiconductors",
-      "price": 459.39,
+      "price": 463.7,
       "currency": "USD",
-      "dailyMove": 7.39,
-      "weeklyMove": 1.31,
-      "monthlyMove": -8.99,
-      "sixMonthMove": -15.32,
-      "ytdMove": 105.57,
-      "trendStrength": -11.53,
-      "volatility": 7.98,
-      "volPenalty": 23.9,
-      "distanceFromHigh": -29.26,
-      "distanceFromLow": 13.6,
+      "dailyMove": 8.4,
+      "weeklyMove": 2.26,
+      "monthlyMove": -8.14,
+      "sixMonthMove": -14.53,
+      "ytdMove": 107.5,
+      "trendStrength": -11.5,
+      "volatility": 8.03,
+      "volPenalty": 24.1,
+      "distanceFromHigh": -28.6,
+      "distanceFromLow": 14.66,
       "cusum": {
         "status": "upside_shift",
-        "upperStat": 25.745,
-        "lowerStat": -19.585,
-        "threshold": 17.478,
-        "baselineMean": 0.422,
-        "baselineStdev": 4.37
+        "upperStat": 25.675,
+        "lowerStat": -19.63,
+        "threshold": 17.504,
+        "baselineMean": 0.432,
+        "baselineStdev": 4.376
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -28.0,
-        "high": 45.1,
-        "projectedMean": 8.6
+        "low": -27.9,
+        "high": 45.6,
+        "projectedMean": 8.9
       },
       "regimeProbabilities": {
-        "bull": 0.1665,
-        "neutral": 0.4152,
-        "bear": 0.4183
+        "bull": 0.1756,
+        "neutral": 0.4185,
+        "bear": 0.406
       },
-      "score": 6,
+      "score": 7,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
@@ -375,44 +375,44 @@
         -16.42,
         -13.22
       ],
-      "updatedAt": 1796149503
+      "updatedAt": 1796217005
     },
     "AVGO": {
       "symbol": "AVGO",
       "companyName": "Broadcom Inc.",
       "group": "semiconductors",
-      "price": 344.17,
+      "price": 341.86,
       "currency": "USD",
-      "dailyMove": 6.13,
-      "weeklyMove": 9.77,
-      "monthlyMove": 5.55,
-      "sixMonthMove": -28.18,
-      "ytdMove": -0.99,
-      "trendStrength": -3.68,
-      "volatility": 5.29,
-      "volPenalty": 15.9,
-      "distanceFromHigh": -8.59,
-      "distanceFromLow": 18.06,
+      "dailyMove": 5.41,
+      "weeklyMove": 9.03,
+      "monthlyMove": 4.84,
+      "sixMonthMove": -28.66,
+      "ytdMove": -1.66,
+      "trendStrength": -3.7,
+      "volatility": 5.25,
+      "volPenalty": 15.8,
+      "distanceFromHigh": -9.2,
+      "distanceFromLow": 17.26,
       "cusum": {
         "status": "upside_shift",
-        "upperStat": 16.671,
-        "lowerStat": -11.349,
-        "threshold": 11.407,
-        "baselineMean": -0.037,
-        "baselineStdev": 2.852
+        "upperStat": 16.641,
+        "lowerStat": -11.354,
+        "threshold": 11.428,
+        "baselineMean": -0.032,
+        "baselineStdev": 2.857
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -24.2,
-        "high": 24.3,
+        "low": -24.0,
+        "high": 24.2,
         "projectedMean": 0.1
       },
       "regimeProbabilities": {
-        "bull": 0.3734,
-        "neutral": 0.432,
-        "bear": 0.1946
+        "bull": 0.358,
+        "neutral": 0.4372,
+        "bear": 0.2048
       },
-      "score": 40,
+      "score": 39,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
@@ -423,44 +423,44 @@
         -4.86,
         -9.9
       ],
-      "updatedAt": 1796149503
+      "updatedAt": 1796217005
     },
     "ARM": {
       "symbol": "ARM",
       "companyName": "Arm Holdings plc",
       "group": "semiconductors",
-      "price": 180.28,
+      "price": 179.48,
       "currency": "USD",
-      "dailyMove": 5.23,
-      "weeklyMove": 2.04,
-      "monthlyMove": -12.47,
-      "sixMonthMove": -56.22,
-      "ytdMove": 57.13,
-      "trendStrength": -21.37,
-      "volatility": 7.57,
-      "volPenalty": 22.7,
-      "distanceFromHigh": -45.89,
-      "distanceFromLow": 18.45,
+      "dailyMove": 4.76,
+      "weeklyMove": 1.59,
+      "monthlyMove": -12.86,
+      "sixMonthMove": -56.42,
+      "ytdMove": 56.44,
+      "trendStrength": -21.38,
+      "volatility": 7.55,
+      "volPenalty": 22.6,
+      "distanceFromHigh": -46.13,
+      "distanceFromLow": 17.92,
       "cusum": {
         "status": "no_change",
-        "upperStat": 13.17,
-        "lowerStat": -13.726,
-        "threshold": 20.891,
-        "baselineMean": 0.296,
-        "baselineStdev": 5.223
+        "upperStat": 13.168,
+        "lowerStat": -13.708,
+        "threshold": 20.935,
+        "baselineMean": 0.293,
+        "baselineStdev": 5.234
       },
       "expectedRange": {
         "horizonTradingDays": 21,
         "low": -29.2,
-        "high": 40.1,
-        "projectedMean": 5.5
+        "high": 40.0,
+        "projectedMean": 5.4
       },
       "regimeProbabilities": {
-        "bull": 0.2894,
-        "neutral": 0.5068,
-        "bear": 0.2038
+        "bull": 0.2823,
+        "neutral": 0.5092,
+        "bear": 0.2084
       },
-      "score": 3,
+      "score": 2,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
@@ -471,44 +471,44 @@
         -11.32,
         -3.17
       ],
-      "updatedAt": 1796149503
+      "updatedAt": 1796217005
     },
     "DELL": {
       "symbol": "DELL",
       "companyName": "Dell Technologies Inc.",
       "group": "pc_makers",
-      "price": 350.1,
+      "price": 353.01,
       "currency": "USD",
-      "dailyMove": 6.61,
-      "weeklyMove": 4.54,
-      "monthlyMove": -17.49,
-      "sixMonthMove": -16.86,
-      "ytdMove": 173.94,
-      "trendStrength": -24.61,
-      "volatility": 8.37,
-      "volPenalty": 25.1,
-      "distanceFromHigh": -40.5,
-      "distanceFromLow": 25.93,
+      "dailyMove": 7.49,
+      "weeklyMove": 5.4,
+      "monthlyMove": -16.8,
+      "sixMonthMove": -16.17,
+      "ytdMove": 176.22,
+      "trendStrength": -24.59,
+      "volatility": 8.4,
+      "volPenalty": 25.2,
+      "distanceFromHigh": -40.01,
+      "distanceFromLow": 26.97,
       "cusum": {
         "status": "no_change",
-        "upperStat": 17.371,
-        "lowerStat": -19.9,
-        "threshold": 19.999,
-        "baselineMean": 0.592,
-        "baselineStdev": 5.0
+        "upperStat": 17.377,
+        "lowerStat": -19.871,
+        "threshold": 20.033,
+        "baselineMean": 0.582,
+        "baselineStdev": 5.008
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -27.3,
+        "low": -27.6,
         "high": 49.4,
-        "projectedMean": 11.1
+        "projectedMean": 10.9
       },
       "regimeProbabilities": {
-        "bull": 0.3515,
-        "neutral": 0.4529,
-        "bear": 0.1956
+        "bull": 0.3641,
+        "neutral": 0.4492,
+        "bear": 0.1867
       },
-      "score": 4,
+      "score": 5,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
@@ -519,42 +519,42 @@
         -15.8,
         1.41
       ],
-      "updatedAt": 1796149503
+      "updatedAt": 1796217005
     },
     "HPQ": {
       "symbol": "HPQ",
       "companyName": "HP Inc.",
       "group": "pc_makers",
-      "price": 30.44,
+      "price": 30.54,
       "currency": "USD",
-      "dailyMove": -0.72,
-      "weeklyMove": 5.33,
-      "monthlyMove": 5.77,
-      "sixMonthMove": 16.9,
-      "ytdMove": 37.61,
-      "trendStrength": -4.53,
+      "dailyMove": -0.39,
+      "weeklyMove": 5.67,
+      "monthlyMove": 6.12,
+      "sixMonthMove": 17.28,
+      "ytdMove": 38.07,
+      "trendStrength": -4.52,
       "volatility": 3.58,
       "volPenalty": 10.7,
-      "distanceFromHigh": -14.21,
-      "distanceFromLow": 9.42,
+      "distanceFromHigh": -13.92,
+      "distanceFromLow": 9.78,
       "cusum": {
         "status": "no_change",
-        "upperStat": 11.496,
-        "lowerStat": -3.253,
+        "upperStat": 11.522,
+        "lowerStat": -3.24,
         "threshold": 11.933,
-        "baselineMean": 0.11,
+        "baselineMean": 0.097,
         "baselineStdev": 2.983
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -13.6,
-        "high": 19.2,
-        "projectedMean": 2.8
+        "low": -13.8,
+        "high": 19.0,
+        "projectedMean": 2.6
       },
       "regimeProbabilities": {
-        "bull": 0.4174,
-        "neutral": 0.4667,
-        "bear": 0.1158
+        "bull": 0.4309,
+        "neutral": 0.4602,
+        "bear": 0.1089
       },
       "score": 36,
       "action": "AVOID",
@@ -567,42 +567,42 @@
         -3.67,
         15.56
       ],
-      "updatedAt": 1796149503
+      "updatedAt": 1796217005
     },
     "LNVGY": {
       "symbol": "LNVGY",
       "companyName": "Lenovo Group Limited",
       "group": "pc_makers",
-      "price": 47.98,
+      "price": 48.01,
       "currency": "USD",
-      "dailyMove": -0.25,
-      "weeklyMove": -3.75,
-      "monthlyMove": -5.57,
-      "sixMonthMove": -26.01,
-      "ytdMove": 95.04,
+      "dailyMove": -0.19,
+      "weeklyMove": -3.69,
+      "monthlyMove": -5.51,
+      "sixMonthMove": -25.97,
+      "ytdMove": 95.16,
       "trendStrength": -28.05,
       "volatility": 8.2,
       "volPenalty": 24.6,
-      "distanceFromHigh": -49.93,
-      "distanceFromLow": 20.55,
+      "distanceFromHigh": -49.9,
+      "distanceFromLow": 20.63,
       "cusum": {
         "status": "upside_shift",
-        "upperStat": 22.69,
-        "lowerStat": -15.391,
-        "threshold": 17.257,
-        "baselineMean": 0.405,
-        "baselineStdev": 4.314
+        "upperStat": 22.689,
+        "lowerStat": -15.364,
+        "threshold": 17.293,
+        "baselineMean": 0.4,
+        "baselineStdev": 4.323
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -29.9,
-        "high": 45.3,
-        "projectedMean": 7.7
+        "low": -30.0,
+        "high": 45.2,
+        "projectedMean": 7.6
       },
       "regimeProbabilities": {
-        "bull": 0.4686,
-        "neutral": 0.3881,
-        "bear": 0.1433
+        "bull": 0.47,
+        "neutral": 0.3878,
+        "bear": 0.1422
       },
       "score": 11,
       "action": "AVOID",
@@ -615,44 +615,44 @@
         -16.17,
         17.67
       ],
-      "updatedAt": 1796149503
+      "updatedAt": 1796217005
     },
     "MU": {
       "symbol": "MU",
       "companyName": "Micron Technology, Inc.",
       "group": "memory_storage",
-      "price": 720.92,
+      "price": 731.58,
       "currency": "USD",
-      "dailyMove": 4.41,
-      "weeklyMove": 1.87,
-      "monthlyMove": -18.52,
-      "sixMonthMove": -33.22,
-      "ytdMove": 128.56,
-      "trendStrength": -18.59,
-      "volatility": 8.54,
-      "volPenalty": 25.6,
-      "distanceFromHigh": -34.31,
-      "distanceFromLow": 21.26,
+      "dailyMove": 5.96,
+      "weeklyMove": 3.37,
+      "monthlyMove": -17.31,
+      "sixMonthMove": -32.23,
+      "ytdMove": 131.94,
+      "trendStrength": -18.55,
+      "volatility": 8.59,
+      "volPenalty": 25.8,
+      "distanceFromHigh": -33.33,
+      "distanceFromLow": 23.06,
       "cusum": {
         "status": "no_change",
-        "upperStat": 15.777,
-        "lowerStat": -20.623,
-        "threshold": 20.722,
-        "baselineMean": 0.672,
-        "baselineStdev": 5.18
+        "upperStat": 15.767,
+        "lowerStat": -20.622,
+        "threshold": 20.765,
+        "baselineMean": 0.676,
+        "baselineStdev": 5.191
       },
       "expectedRange": {
         "horizonTradingDays": 21,
         "low": -26.8,
-        "high": 51.5,
-        "projectedMean": 12.4
+        "high": 52.0,
+        "projectedMean": 12.6
       },
       "regimeProbabilities": {
-        "bull": 0.2313,
-        "neutral": 0.4783,
-        "bear": 0.2903
+        "bull": 0.2496,
+        "neutral": 0.4788,
+        "bear": 0.2716
       },
-      "score": 0,
+      "score": 1,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
@@ -663,44 +663,44 @@
         -13.53,
         -6.3
       ],
-      "updatedAt": 1796149504
+      "updatedAt": 1796217005
     },
     "WDC": {
       "symbol": "WDC",
       "companyName": "Western Digital Corporation",
       "group": "memory_storage",
-      "price": 329.43,
+      "price": 337.22,
       "currency": "USD",
-      "dailyMove": 2.43,
-      "weeklyMove": 10.83,
-      "monthlyMove": -10.02,
-      "sixMonthMove": -44.55,
-      "ytdMove": 75.51,
-      "trendStrength": -17.51,
-      "volatility": 7.56,
-      "volPenalty": 22.7,
-      "distanceFromHigh": -31.69,
-      "distanceFromLow": 26.17,
+      "dailyMove": 4.85,
+      "weeklyMove": 13.45,
+      "monthlyMove": -7.89,
+      "sixMonthMove": -43.24,
+      "ytdMove": 79.66,
+      "trendStrength": -17.44,
+      "volatility": 7.61,
+      "volPenalty": 22.8,
+      "distanceFromHigh": -30.08,
+      "distanceFromLow": 29.15,
       "cusum": {
         "status": "no_change",
-        "upperStat": 11.288,
-        "lowerStat": -19.881,
-        "threshold": 20.557,
-        "baselineMean": 0.447,
-        "baselineStdev": 5.139
+        "upperStat": 13.072,
+        "lowerStat": -19.895,
+        "threshold": 20.59,
+        "baselineMean": 0.459,
+        "baselineStdev": 5.148
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -25.7,
-        "high": 43.5,
-        "projectedMean": 8.9
+        "low": -25.6,
+        "high": 44.2,
+        "projectedMean": 9.3
       },
       "regimeProbabilities": {
-        "bull": 0.4683,
-        "neutral": 0.4333,
-        "bear": 0.0984
+        "bull": 0.5037,
+        "neutral": 0.4124,
+        "bear": 0.0839
       },
-      "score": 18,
+      "score": 21,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
@@ -711,44 +711,44 @@
         -4.64,
         -1.57
       ],
-      "updatedAt": 1796149504
+      "updatedAt": 1796217005
     },
     "STX": {
       "symbol": "STX",
       "companyName": "Seagate Technology Holdings plc",
       "group": "memory_storage",
-      "price": 585.8,
+      "price": 593.65,
       "currency": "USD",
-      "dailyMove": 3.94,
-      "weeklyMove": 12.63,
-      "monthlyMove": -9.12,
-      "sixMonthMove": -37.73,
-      "ytdMove": 103.73,
-      "trendStrength": -22.56,
-      "volatility": 7.65,
-      "volPenalty": 23.0,
-      "distanceFromHigh": -38.05,
-      "distanceFromLow": 28.18,
+      "dailyMove": 5.33,
+      "weeklyMove": 14.14,
+      "monthlyMove": -7.9,
+      "sixMonthMove": -36.89,
+      "ytdMove": 106.46,
+      "trendStrength": -22.52,
+      "volatility": 7.69,
+      "volPenalty": 23.1,
+      "distanceFromHigh": -37.22,
+      "distanceFromLow": 29.9,
       "cusum": {
         "status": "downside_shift",
-        "upperStat": 13.967,
-        "lowerStat": -20.558,
-        "threshold": 18.932,
-        "baselineMean": 0.453,
-        "baselineStdev": 4.733
+        "upperStat": 15.325,
+        "lowerStat": -20.564,
+        "threshold": 18.968,
+        "baselineMean": 0.46,
+        "baselineStdev": 4.742
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -25.9,
-        "high": 44.2,
-        "projectedMean": 9.1
+        "low": -25.8,
+        "high": 44.6,
+        "projectedMean": 9.4
       },
       "regimeProbabilities": {
-        "bull": 0.4734,
-        "neutral": 0.4154,
-        "bear": 0.1112
+        "bull": 0.4923,
+        "neutral": 0.4052,
+        "bear": 0.1025
       },
-      "score": 8,
+      "score": 10,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
@@ -759,44 +759,44 @@
         -4.36,
         -2.25
       ],
-      "updatedAt": 1796149504
+      "updatedAt": 1796217006
     },
     "TSLA": {
       "symbol": "TSLA",
       "companyName": "Tesla, Inc.",
       "group": "volatile",
-      "price": 422.52,
+      "price": 424.46,
       "currency": "USD",
-      "dailyMove": 2.12,
-      "weeklyMove": 9.61,
-      "monthlyMove": 5.68,
-      "sixMonthMove": -0.28,
-      "ytdMove": -3.55,
-      "trendStrength": 1.01,
-      "volatility": 4.68,
+      "dailyMove": 2.59,
+      "weeklyMove": 10.12,
+      "monthlyMove": 6.17,
+      "sixMonthMove": 0.18,
+      "ytdMove": -3.11,
+      "trendStrength": 1.03,
+      "volatility": 4.69,
       "volPenalty": 14.1,
       "distanceFromHigh": 0.0,
-      "distanceFromLow": 22.93,
+      "distanceFromLow": 23.5,
       "cusum": {
         "status": "upside_shift",
-        "upperStat": 12.427,
-        "lowerStat": -11.35,
-        "threshold": 11.149,
-        "baselineMean": 0.012,
-        "baselineStdev": 2.787
+        "upperStat": 12.873,
+        "lowerStat": -11.346,
+        "threshold": 11.174,
+        "baselineMean": 0.013,
+        "baselineStdev": 2.793
       },
       "expectedRange": {
         "horizonTradingDays": 21,
         "low": -20.7,
-        "high": 22.3,
-        "projectedMean": 0.8
+        "high": 22.4,
+        "projectedMean": 0.9
       },
       "regimeProbabilities": {
-        "bull": 0.551,
-        "neutral": 0.3708,
-        "bear": 0.0782
+        "bull": 0.5617,
+        "neutral": 0.3644,
+        "bear": 0.074
       },
-      "score": 58,
+      "score": 59,
       "action": "WAIT",
       "risk": "High",
       "confidence": "High",
@@ -807,44 +807,44 @@
         -5.8,
         6.83
       ],
-      "updatedAt": 1796149504
+      "updatedAt": 1796217006
     },
     "NFLX": {
       "symbol": "NFLX",
       "companyName": "Netflix, Inc.",
       "group": "volatile",
-      "price": 61.13,
+      "price": 61.02,
       "currency": "USD",
-      "dailyMove": -0.72,
-      "weeklyMove": 5.22,
-      "monthlyMove": -1.52,
-      "sixMonthMove": -25.01,
-      "ytdMove": -32.81,
+      "dailyMove": -0.91,
+      "weeklyMove": 5.03,
+      "monthlyMove": -1.71,
+      "sixMonthMove": -25.15,
+      "ytdMove": -32.94,
       "trendStrength": -6.05,
       "volatility": 2.13,
       "volPenalty": 6.4,
-      "distanceFromHigh": -26.1,
-      "distanceFromLow": 7.76,
+      "distanceFromHigh": -26.24,
+      "distanceFromLow": 7.56,
       "cusum": {
         "status": "no_change",
-        "upperStat": 4.584,
-        "lowerStat": -3.299,
-        "threshold": 9.057,
-        "baselineMean": -0.217,
-        "baselineStdev": 2.264
+        "upperStat": 4.583,
+        "lowerStat": -3.27,
+        "threshold": 9.076,
+        "baselineMean": -0.218,
+        "baselineStdev": 2.269
       },
       "expectedRange": {
         "horizonTradingDays": 21,
         "low": -14.1,
-        "high": 5.5,
-        "projectedMean": -4.3
+        "high": 5.4,
+        "projectedMean": -4.4
       },
       "regimeProbabilities": {
-        "bull": 0.3192,
-        "neutral": 0.6024,
-        "bear": 0.0785
+        "bull": 0.3085,
+        "neutral": 0.6092,
+        "bear": 0.0823
       },
-      "score": 30,
+      "score": 29,
       "action": "AVOID",
       "risk": "Moderate",
       "confidence": "Medium",
@@ -855,44 +855,44 @@
         -6.75,
         4.23
       ],
-      "updatedAt": 1796149504
+      "updatedAt": 1796217006
     },
     "PLTR": {
       "symbol": "PLTR",
       "companyName": "Palantir Technologies Inc.",
       "group": "volatile",
-      "price": 179.97,
+      "price": 180.55,
       "currency": "USD",
-      "dailyMove": 6.88,
-      "weeklyMove": 12.93,
-      "monthlyMove": -2.25,
-      "sixMonthMove": 26.56,
-      "ytdMove": 7.21,
-      "trendStrength": -9.78,
-      "volatility": 4.65,
-      "volPenalty": 13.9,
-      "distanceFromHigh": -13.91,
-      "distanceFromLow": 25.42,
+      "dailyMove": 7.22,
+      "weeklyMove": 13.3,
+      "monthlyMove": -1.93,
+      "sixMonthMove": 26.97,
+      "ytdMove": 7.56,
+      "trendStrength": -9.77,
+      "volatility": 4.67,
+      "volPenalty": 14.0,
+      "distanceFromHigh": -13.63,
+      "distanceFromLow": 25.83,
       "cusum": {
         "status": "no_change",
-        "upperStat": 11.634,
-        "lowerStat": -8.232,
-        "threshold": 15.212,
-        "baselineMean": 0.097,
-        "baselineStdev": 3.803
+        "upperStat": 12.007,
+        "lowerStat": -8.21,
+        "threshold": 15.238,
+        "baselineMean": 0.089,
+        "baselineStdev": 3.809
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -19.2,
+        "low": -19.4,
         "high": 23.4,
-        "projectedMean": 2.1
+        "projectedMean": 2.0
       },
       "regimeProbabilities": {
-        "bull": 0.541,
-        "neutral": 0.4196,
-        "bear": 0.0394
+        "bull": 0.5523,
+        "neutral": 0.4103,
+        "bear": 0.0374
       },
-      "score": 37,
+      "score": 38,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
@@ -903,42 +903,42 @@
         -10.43,
         12.03
       ],
-      "updatedAt": 1796149504
+      "updatedAt": 1796217006
     },
     "MSTR": {
       "symbol": "MSTR",
       "companyName": "MicroStrategy Incorporated",
       "group": "volatile",
-      "price": 85.5,
+      "price": 85.39,
       "currency": "USD",
-      "dailyMove": 7.48,
-      "weeklyMove": 1.3,
-      "monthlyMove": -34.49,
-      "sixMonthMove": -32.44,
-      "ytdMove": -45.6,
+      "dailyMove": 7.34,
+      "weeklyMove": 1.17,
+      "monthlyMove": -34.57,
+      "sixMonthMove": -32.52,
+      "ytdMove": -45.67,
       "trendStrength": -21.29,
-      "volatility": 5.42,
-      "volPenalty": 16.3,
-      "distanceFromHigh": -49.26,
-      "distanceFromLow": 10.25,
+      "volatility": 5.41,
+      "volPenalty": 16.2,
+      "distanceFromHigh": -49.32,
+      "distanceFromLow": 10.11,
       "cusum": {
         "status": "downside_shift",
-        "upperStat": 5.867,
-        "lowerStat": -27.348,
-        "threshold": 20.812,
-        "baselineMean": 0.015,
-        "baselineStdev": 5.203
+        "upperStat": 5.893,
+        "lowerStat": -27.063,
+        "threshold": 20.801,
+        "baselineMean": -0.01,
+        "baselineStdev": 5.2
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -27.8,
-        "high": 21.9,
-        "projectedMean": -3.0
+        "low": -28.3,
+        "high": 21.3,
+        "projectedMean": -3.5
       },
       "regimeProbabilities": {
-        "bull": 0.0226,
-        "neutral": 0.402,
-        "bear": 0.5753
+        "bull": 0.0228,
+        "neutral": 0.4041,
+        "bear": 0.573
       },
       "score": 0,
       "action": "AVOID",
@@ -951,44 +951,44 @@
         -24.72,
         -5.24
       ],
-      "updatedAt": 1796149505
+      "updatedAt": 1796217006
     },
     "COIN": {
       "symbol": "COIN",
       "companyName": "Coinbase Global, Inc.",
       "group": "volatile",
-      "price": 110.99,
+      "price": 109.59,
       "currency": "USD",
-      "dailyMove": 6.81,
-      "weeklyMove": 2.03,
-      "monthlyMove": -22.68,
-      "sixMonthMove": -32.0,
-      "ytdMove": -53.08,
-      "trendStrength": -21.58,
-      "volatility": 4.61,
-      "volPenalty": 13.8,
-      "distanceFromHigh": -44.8,
-      "distanceFromLow": 8.84,
+      "dailyMove": 5.47,
+      "weeklyMove": 0.74,
+      "monthlyMove": -23.65,
+      "sixMonthMove": -32.86,
+      "ytdMove": -53.67,
+      "trendStrength": -21.61,
+      "volatility": 4.5,
+      "volPenalty": 13.5,
+      "distanceFromHigh": -45.5,
+      "distanceFromLow": 7.47,
       "cusum": {
         "status": "no_change",
-        "upperStat": 5.488,
-        "lowerStat": -11.193,
-        "threshold": 18.177,
-        "baselineMean": -0.172,
-        "baselineStdev": 4.544
+        "upperStat": 5.492,
+        "lowerStat": -11.117,
+        "threshold": 18.213,
+        "baselineMean": -0.179,
+        "baselineStdev": 4.553
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -26.1,
-        "high": 16.2,
-        "projectedMean": -5.0
+        "low": -25.8,
+        "high": 15.4,
+        "projectedMean": -5.2
       },
       "regimeProbabilities": {
-        "bull": 0.0914,
-        "neutral": 0.6207,
-        "bear": 0.2878
+        "bull": 0.0712,
+        "neutral": 0.6091,
+        "bear": 0.3197
       },
-      "score": 3,
+      "score": 2,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
@@ -999,44 +999,44 @@
         -16.68,
         -1.68
       ],
-      "updatedAt": 1796149505
+      "updatedAt": 1796217006
     },
     "SMCI": {
       "symbol": "SMCI",
       "companyName": "Super Micro Computer, Inc.",
       "group": "volatile",
-      "price": 25.5,
+      "price": 25.63,
       "currency": "USD",
-      "dailyMove": 7.21,
-      "weeklyMove": 3.93,
-      "monthlyMove": -22.63,
-      "sixMonthMove": -46.24,
-      "ytdMove": -17.65,
-      "trendStrength": -21.83,
-      "volatility": 6.41,
-      "volPenalty": 19.2,
-      "distanceFromHigh": -43.27,
-      "distanceFromLow": 17.76,
+      "dailyMove": 7.78,
+      "weeklyMove": 4.48,
+      "monthlyMove": -22.22,
+      "sixMonthMove": -45.95,
+      "ytdMove": -17.22,
+      "trendStrength": -21.82,
+      "volatility": 6.45,
+      "volPenalty": 19.4,
+      "distanceFromHigh": -42.97,
+      "distanceFromLow": 18.38,
       "cusum": {
         "status": "no_change",
-        "upperStat": 10.184,
-        "lowerStat": -12.729,
-        "threshold": 23.808,
-        "baselineMean": 0.143,
-        "baselineStdev": 5.952
+        "upperStat": 10.171,
+        "lowerStat": -12.736,
+        "threshold": 23.855,
+        "baselineMean": 0.15,
+        "baselineStdev": 5.964
       },
       "expectedRange": {
         "horizonTradingDays": 21,
         "low": -27.8,
-        "high": 31.0,
-        "projectedMean": 1.6
+        "high": 31.4,
+        "projectedMean": 1.8
       },
       "regimeProbabilities": {
-        "bull": 0.2253,
-        "neutral": 0.6223,
-        "bear": 0.1524
+        "bull": 0.2343,
+        "neutral": 0.6191,
+        "bear": 0.1466
       },
-      "score": 4,
+      "score": 5,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
@@ -1047,7 +1047,7 @@
         -11.67,
         -0.34
       ],
-      "updatedAt": 1796149505
+      "updatedAt": 1796217006
     }
   }
 }
