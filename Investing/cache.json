@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796733659,
+  "generatedAt": 1796779304,
   "groups": {
     "big_tech": [
       "AAPL",
@@ -59,22 +59,22 @@
       "distanceFromLow": 10.82,
       "cusum": {
         "status": "no_change",
-        "upperStat": 1.525,
-        "lowerStat": -1.429,
-        "threshold": 6.409,
-        "baselineMean": 0.104,
-        "baselineStdev": 1.602
+        "upperStat": 1.522,
+        "lowerStat": -1.428,
+        "threshold": 6.422,
+        "baselineMean": 0.105,
+        "baselineStdev": 1.606
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -3.2,
-        "high": 7.5,
+        "low": -3.1,
+        "high": 7.6,
         "projectedMean": 2.2
       },
       "regimeProbabilities": {
-        "bull": 0.2363,
-        "neutral": 0.6436,
-        "bear": 0.1201
+        "bull": 0.2347,
+        "neutral": 0.6453,
+        "bear": 0.12
       },
       "score": 44,
       "action": "AVOID",
@@ -87,7 +87,7 @@
         0.89,
         -2.46
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -107,11 +107,11 @@
       "distanceFromLow": 1.9,
       "cusum": {
         "status": "no_change",
-        "upperStat": 1.598,
-        "lowerStat": -3.8,
-        "threshold": 8.73,
+        "upperStat": 1.596,
+        "lowerStat": -3.785,
+        "threshold": 8.749,
         "baselineMean": 0.057,
-        "baselineStdev": 2.182
+        "baselineStdev": 2.187
       },
       "expectedRange": {
         "horizonTradingDays": 21,
@@ -120,9 +120,9 @@
         "projectedMean": -0.1
       },
       "regimeProbabilities": {
-        "bull": 0.0337,
-        "neutral": 0.4582,
-        "bear": 0.5082
+        "bull": 0.0334,
+        "neutral": 0.4589,
+        "bear": 0.5077
       },
       "score": 20,
       "action": "AVOID",
@@ -135,7 +135,7 @@
         -3.61,
         -4.66
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -155,22 +155,22 @@
       "distanceFromLow": 8.47,
       "cusum": {
         "status": "no_change",
-        "upperStat": 6.918,
-        "lowerStat": -5.329,
-        "threshold": 8.406,
-        "baselineMean": -0.02,
-        "baselineStdev": 2.101
+        "upperStat": 6.924,
+        "lowerStat": -5.296,
+        "threshold": 8.419,
+        "baselineMean": -0.025,
+        "baselineStdev": 2.105
       },
       "expectedRange": {
         "horizonTradingDays": 21,
         "low": -13.4,
-        "high": 12.9,
-        "projectedMean": -0.2
+        "high": 12.8,
+        "projectedMean": -0.3
       },
       "regimeProbabilities": {
-        "bull": 0.523,
-        "neutral": 0.3747,
-        "bear": 0.1024
+        "bull": 0.5245,
+        "neutral": 0.3741,
+        "bear": 0.1014
       },
       "score": 32,
       "action": "AVOID",
@@ -183,7 +183,7 @@
         -3.31,
         6.81
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -203,11 +203,11 @@
       "distanceFromLow": 6.2,
       "cusum": {
         "status": "no_change",
-        "upperStat": 3.737,
-        "lowerStat": -5.969,
-        "threshold": 8.66,
-        "baselineMean": 0.081,
-        "baselineStdev": 2.165
+        "upperStat": 3.735,
+        "lowerStat": -5.962,
+        "threshold": 8.678,
+        "baselineMean": 0.079,
+        "baselineStdev": 2.169
       },
       "expectedRange": {
         "horizonTradingDays": 21,
@@ -216,9 +216,9 @@
         "projectedMean": 1.5
       },
       "regimeProbabilities": {
-        "bull": 0.3401,
-        "neutral": 0.5259,
-        "bear": 0.134
+        "bull": 0.3406,
+        "neutral": 0.5263,
+        "bear": 0.1331
       },
       "score": 42,
       "action": "AVOID",
@@ -231,7 +231,7 @@
         -8.71,
         5.87
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "META": {
       "symbol": "META",
@@ -251,22 +251,22 @@
       "distanceFromLow": 16.0,
       "cusum": {
         "status": "no_change",
-        "upperStat": 6.832,
-        "lowerStat": -6.539,
-        "threshold": 10.636,
-        "baselineMean": -0.003,
-        "baselineStdev": 2.659
+        "upperStat": 6.782,
+        "lowerStat": -6.549,
+        "threshold": 10.652,
+        "baselineMean": 0.003,
+        "baselineStdev": 2.663
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -13.4,
-        "high": 14.5,
-        "projectedMean": 0.6
+        "low": -13.3,
+        "high": 14.6,
+        "projectedMean": 0.7
       },
       "regimeProbabilities": {
-        "bull": 0.8175,
-        "neutral": 0.1787,
-        "bear": 0.0038
+        "bull": 0.816,
+        "neutral": 0.1801,
+        "bear": 0.0039
       },
       "score": 50,
       "action": "AVOID",
@@ -279,7 +279,7 @@
         -1.05,
         2.89
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -299,11 +299,11 @@
       "distanceFromLow": 4.25,
       "cusum": {
         "status": "upside_shift",
-        "upperStat": 30.243,
-        "lowerStat": -26.227,
-        "threshold": 9.661,
-        "baselineMean": 0.032,
-        "baselineStdev": 2.415
+        "upperStat": 30.239,
+        "lowerStat": -26.216,
+        "threshold": 9.682,
+        "baselineMean": 0.033,
+        "baselineStdev": 2.421
       },
       "expectedRange": {
         "horizonTradingDays": 21,
@@ -313,8 +313,8 @@
       },
       "regimeProbabilities": {
         "bull": 0.3847,
-        "neutral": 0.3605,
-        "bear": 0.2548
+        "neutral": 0.3607,
+        "bear": 0.2546
       },
       "score": 1,
       "action": "AVOID",
@@ -327,7 +327,7 @@
         -1.1,
         0.85
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "AMD": {
       "symbol": "AMD",
@@ -347,22 +347,22 @@
       "distanceFromLow": 6.01,
       "cusum": {
         "status": "downside_shift",
-        "upperStat": 16.911,
-        "lowerStat": -18.888,
-        "threshold": 18.344,
-        "baselineMean": 0.414,
-        "baselineStdev": 4.586
+        "upperStat": 16.888,
+        "lowerStat": -18.863,
+        "threshold": 18.384,
+        "baselineMean": 0.415,
+        "baselineStdev": 4.596
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -24.4,
+        "low": -24.3,
         "high": 40.4,
         "projectedMean": 8.0
       },
       "regimeProbabilities": {
-        "bull": 0.2621,
-        "neutral": 0.4456,
-        "bear": 0.2924
+        "bull": 0.2617,
+        "neutral": 0.4461,
+        "bear": 0.2922
       },
       "score": 0,
       "action": "AVOID",
@@ -375,7 +375,7 @@
         -23.41,
         20.79
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -395,22 +395,22 @@
       "distanceFromLow": 6.41,
       "cusum": {
         "status": "upside_shift",
-        "upperStat": 16.718,
-        "lowerStat": -11.155,
-        "threshold": 11.75,
-        "baselineMean": -0.092,
-        "baselineStdev": 2.938
+        "upperStat": 16.732,
+        "lowerStat": -11.137,
+        "threshold": 11.77,
+        "baselineMean": -0.098,
+        "baselineStdev": 2.943
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -23.9,
-        "high": 21.7,
-        "projectedMean": -1.1
+        "low": -24.0,
+        "high": 21.6,
+        "projectedMean": -1.2
       },
       "regimeProbabilities": {
-        "bull": 0.3441,
-        "neutral": 0.4383,
-        "bear": 0.2176
+        "bull": 0.3452,
+        "neutral": 0.4385,
+        "bear": 0.2164
       },
       "score": 31,
       "action": "AVOID",
@@ -423,7 +423,7 @@
         -15.02,
         14.37
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "ARM": {
       "symbol": "ARM",
@@ -443,22 +443,22 @@
       "distanceFromLow": 1.08,
       "cusum": {
         "status": "no_change",
-        "upperStat": 13.177,
-        "lowerStat": -12.296,
-        "threshold": 21.314,
-        "baselineMean": 0.236,
-        "baselineStdev": 5.329
+        "upperStat": 13.178,
+        "lowerStat": -12.273,
+        "threshold": 21.358,
+        "baselineMean": 0.23,
+        "baselineStdev": 5.339
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -29.3,
-        "high": 37.2,
-        "projectedMean": 3.9
+        "low": -29.4,
+        "high": 37.1,
+        "projectedMean": 3.8
       },
       "regimeProbabilities": {
-        "bull": 0.2635,
-        "neutral": 0.5092,
-        "bear": 0.2273
+        "bull": 0.264,
+        "neutral": 0.5098,
+        "bear": 0.2262
       },
       "score": 0,
       "action": "AVOID",
@@ -471,7 +471,7 @@
         -11.63,
         11.22
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "DELL": {
       "symbol": "DELL",
@@ -491,22 +491,22 @@
       "distanceFromLow": 20.19,
       "cusum": {
         "status": "no_change",
-        "upperStat": 17.391,
-        "lowerStat": -15.2,
-        "threshold": 20.597,
-        "baselineMean": 0.497,
-        "baselineStdev": 5.149
+        "upperStat": 17.377,
+        "lowerStat": -15.225,
+        "threshold": 20.635,
+        "baselineMean": 0.506,
+        "baselineStdev": 5.159
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -24.9,
-        "high": 45.4,
-        "projectedMean": 10.2
+        "low": -24.8,
+        "high": 45.6,
+        "projectedMean": 10.4
       },
       "regimeProbabilities": {
-        "bull": 0.4876,
-        "neutral": 0.405,
-        "bear": 0.1074
+        "bull": 0.4864,
+        "neutral": 0.4059,
+        "bear": 0.1076
       },
       "score": 10,
       "action": "AVOID",
@@ -519,7 +519,7 @@
         -5.13,
         26.63
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "HPQ": {
       "symbol": "HPQ",
@@ -539,22 +539,22 @@
       "distanceFromLow": 12.26,
       "cusum": {
         "status": "no_change",
-        "upperStat": 11.495,
-        "lowerStat": -3.232,
-        "threshold": 12.02,
-        "baselineMean": 0.1,
-        "baselineStdev": 3.005
+        "upperStat": 11.499,
+        "lowerStat": -3.224,
+        "threshold": 12.042,
+        "baselineMean": 0.095,
+        "baselineStdev": 3.011
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -12.5,
-        "high": 18.1,
-        "projectedMean": 2.8
+        "low": -12.6,
+        "high": 18.0,
+        "projectedMean": 2.7
       },
       "regimeProbabilities": {
-        "bull": 0.574,
-        "neutral": 0.3816,
-        "bear": 0.0444
+        "bull": 0.5755,
+        "neutral": 0.3807,
+        "bear": 0.0438
       },
       "score": 44,
       "action": "AVOID",
@@ -567,55 +567,55 @@
         8.69,
         1.25
       ],
-      "updatedAt": 1796733658
+      "updatedAt": 1796779303
     },
     "LNVGY": {
       "symbol": "LNVGY",
       "companyName": "Lenovo Group Limited",
       "group": "pc_makers",
-      "price": 46.84,
+      "price": 48.86,
       "currency": "USD",
-      "dailyMove": -3.2,
-      "weeklyMove": -2.62,
-      "monthlyMove": 0.49,
-      "sixMonthMove": -26.5,
-      "ytdMove": 90.41,
-      "trendStrength": -24.17,
-      "volatility": 7.72,
-      "volPenalty": 23.2,
-      "distanceFromHigh": -51.12,
-      "distanceFromLow": 17.69,
+      "dailyMove": 4.31,
+      "weeklyMove": 1.77,
+      "monthlyMove": -0.39,
+      "sixMonthMove": -15.82,
+      "ytdMove": 98.62,
+      "trendStrength": -23.17,
+      "volatility": 7.78,
+      "volPenalty": 23.3,
+      "distanceFromHigh": -49.01,
+      "distanceFromLow": 22.76,
       "cusum": {
         "status": "upside_shift",
-        "upperStat": 22.67,
-        "lowerStat": -15.171,
-        "threshold": 17.629,
-        "baselineMean": 0.378,
-        "baselineStdev": 4.407
+        "upperStat": 22.658,
+        "lowerStat": -15.213,
+        "threshold": 17.619,
+        "baselineMean": 0.391,
+        "baselineStdev": 4.405
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -28.0,
-        "high": 42.8,
-        "projectedMean": 7.4
+        "low": -27.7,
+        "high": 43.6,
+        "projectedMean": 7.9
       },
       "regimeProbabilities": {
-        "bull": 0.4913,
-        "neutral": 0.3877,
-        "bear": 0.1211
+        "bull": 0.2297,
+        "neutral": 0.4378,
+        "bear": 0.3325
       },
-      "score": 14,
+      "score": 5,
       "action": "AVOID",
       "risk": "High",
       "confidence": "Medium",
       "trailingBlocks": [
-        -14.36,
-        -2.51,
-        -15.47,
-        -1.49,
-        15.63
+        -17.8,
+        2.27,
+        -16.17,
+        17.67,
+        2.91
       ],
-      "updatedAt": 1796733659
+      "updatedAt": 1796779303
     },
     "MU": {
       "symbol": "MU",
@@ -635,22 +635,22 @@
       "distanceFromLow": 14.06,
       "cusum": {
         "status": "no_change",
-        "upperStat": 15.781,
-        "lowerStat": -15.574,
-        "threshold": 21.357,
-        "baselineMean": 0.589,
-        "baselineStdev": 5.339
+        "upperStat": 15.783,
+        "lowerStat": -15.499,
+        "threshold": 21.399,
+        "baselineMean": 0.582,
+        "baselineStdev": 5.35
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -23.6,
-        "high": 47.1,
-        "projectedMean": 11.7
+        "low": -23.8,
+        "high": 46.9,
+        "projectedMean": 11.6
       },
       "regimeProbabilities": {
-        "bull": 0.4019,
-        "neutral": 0.4526,
-        "bear": 0.1456
+        "bull": 0.4027,
+        "neutral": 0.4527,
+        "bear": 0.1446
       },
       "score": 5,
       "action": "AVOID",
@@ -663,7 +663,7 @@
         -14.75,
         26.59
       ],
-      "updatedAt": 1796733659
+      "updatedAt": 1796779304
     },
     "WDC": {
       "symbol": "WDC",
@@ -683,22 +683,22 @@
       "distanceFromLow": 14.45,
       "cusum": {
         "status": "no_change",
-        "upperStat": 13.243,
-        "lowerStat": -9.707,
-        "threshold": 21.148,
-        "baselineMean": 0.332,
-        "baselineStdev": 5.287
+        "upperStat": 13.219,
+        "lowerStat": -9.704,
+        "threshold": 21.194,
+        "baselineMean": 0.334,
+        "baselineStdev": 5.299
       },
       "expectedRange": {
         "horizonTradingDays": 21,
         "low": -22.2,
         "high": 37.9,
-        "projectedMean": 7.8
+        "projectedMean": 7.9
       },
       "regimeProbabilities": {
-        "bull": 0.4382,
-        "neutral": 0.4544,
-        "bear": 0.1073
+        "bull": 0.4377,
+        "neutral": 0.4552,
+        "bear": 0.1071
       },
       "score": 7,
       "action": "AVOID",
@@ -711,7 +711,7 @@
         -5.46,
         21.04
       ],
-      "updatedAt": 1796733659
+      "updatedAt": 1796779304
     },
     "STX": {
       "symbol": "STX",
@@ -731,22 +731,22 @@
       "distanceFromLow": 11.51,
       "cusum": {
         "status": "no_change",
-        "upperStat": 15.509,
-        "lowerStat": -10.234,
-        "threshold": 19.534,
-        "baselineMean": 0.328,
-        "baselineStdev": 4.883
+        "upperStat": 15.478,
+        "lowerStat": -10.235,
+        "threshold": 19.574,
+        "baselineMean": 0.334,
+        "baselineStdev": 4.893
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -23.6,
-        "high": 38.8,
-        "projectedMean": 7.6
+        "low": -23.5,
+        "high": 38.9,
+        "projectedMean": 7.7
       },
       "regimeProbabilities": {
-        "bull": 0.4067,
-        "neutral": 0.4503,
-        "bear": 0.1431
+        "bull": 0.4056,
+        "neutral": 0.4511,
+        "bear": 0.1433
       },
       "score": 3,
       "action": "AVOID",
@@ -759,7 +759,7 @@
         -8.45,
         23.15
       ],
-      "updatedAt": 1796733659
+      "updatedAt": 1796779304
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -779,22 +779,22 @@
       "distanceFromLow": 7.11,
       "cusum": {
         "status": "upside_shift",
-        "upperStat": 12.967,
-        "lowerStat": -10.703,
-        "threshold": 11.527,
-        "baselineMean": -0.047,
-        "baselineStdev": 2.882
+        "upperStat": 12.986,
+        "lowerStat": -10.687,
+        "threshold": 11.546,
+        "baselineMean": -0.053,
+        "baselineStdev": 2.887
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -21.3,
-        "high": 20.3,
-        "projectedMean": -0.5
+        "low": -21.5,
+        "high": 20.2,
+        "projectedMean": -0.6
       },
       "regimeProbabilities": {
-        "bull": 0.4457,
-        "neutral": 0.4154,
-        "bear": 0.1389
+        "bull": 0.447,
+        "neutral": 0.4152,
+        "bear": 0.1378
       },
       "score": 39,
       "action": "AVOID",
@@ -807,7 +807,7 @@
         -0.93,
         11.74
       ],
-      "updatedAt": 1796733659
+      "updatedAt": 1796779304
     },
     "NFLX": {
       "symbol": "NFLX",
@@ -827,11 +827,11 @@
       "distanceFromLow": 3.97,
       "cusum": {
         "status": "no_change",
-        "upperStat": 3.407,
-        "lowerStat": -3.7,
-        "threshold": 9.066,
+        "upperStat": 3.396,
+        "lowerStat": -3.68,
+        "threshold": 9.086,
         "baselineMean": -0.158,
-        "baselineStdev": 2.267
+        "baselineStdev": 2.272
       },
       "expectedRange": {
         "horizonTradingDays": 21,
@@ -840,9 +840,9 @@
         "projectedMean": -3.6
       },
       "regimeProbabilities": {
-        "bull": 0.4879,
-        "neutral": 0.4939,
-        "bear": 0.0182
+        "bull": 0.4871,
+        "neutral": 0.4949,
+        "bear": 0.018
       },
       "score": 32,
       "action": "AVOID",
@@ -855,7 +855,7 @@
         -0.69,
         0.62
       ],
-      "updatedAt": 1796733659
+      "updatedAt": 1796779304
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -875,11 +875,11 @@
       "distanceFromLow": 23.74,
       "cusum": {
         "status": "no_change",
-        "upperStat": 12.26,
-        "lowerStat": -5.984,
-        "threshold": 15.464,
-        "baselineMean": 0.018,
-        "baselineStdev": 3.866
+        "upperStat": 12.24,
+        "lowerStat": -5.954,
+        "threshold": 15.498,
+        "baselineMean": 0.017,
+        "baselineStdev": 3.874
       },
       "expectedRange": {
         "horizonTradingDays": 21,
@@ -888,8 +888,8 @@
         "projectedMean": 1.3
       },
       "regimeProbabilities": {
-        "bull": 0.8081,
-        "neutral": 0.1873,
+        "bull": 0.8085,
+        "neutral": 0.1871,
         "bear": 0.0045
       },
       "score": 46,
@@ -903,7 +903,7 @@
         4.42,
         11.11
       ],
-      "updatedAt": 1796733659
+      "updatedAt": 1796779304
     },
     "MSTR": {
       "symbol": "MSTR",
@@ -923,22 +923,22 @@
       "distanceFromLow": 1.04,
       "cusum": {
         "status": "downside_shift",
-        "upperStat": 5.884,
-        "lowerStat": -25.209,
-        "threshold": 20.948,
-        "baselineMean": -0.02,
-        "baselineStdev": 5.237
+        "upperStat": 5.893,
+        "lowerStat": -25.093,
+        "threshold": 20.98,
+        "baselineMean": -0.032,
+        "baselineStdev": 5.245
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -32.1,
-        "high": 20.6,
-        "projectedMean": -5.7
+        "low": -32.4,
+        "high": 20.4,
+        "projectedMean": -6.0
       },
       "regimeProbabilities": {
-        "bull": 0.0387,
-        "neutral": 0.4447,
-        "bear": 0.5166
+        "bull": 0.0392,
+        "neutral": 0.4474,
+        "bear": 0.5135
       },
       "score": 0,
       "action": "AVOID",
@@ -951,7 +951,7 @@
         -11.47,
         -11.26
       ],
-      "updatedAt": 1796733659
+      "updatedAt": 1796779304
     },
     "COIN": {
       "symbol": "COIN",
@@ -971,22 +971,22 @@
       "distanceFromLow": 7.92,
       "cusum": {
         "status": "no_change",
-        "upperStat": 5.818,
-        "lowerStat": -11.128,
-        "threshold": 18.419,
-        "baselineMean": -0.204,
-        "baselineStdev": 4.605
+        "upperStat": 5.82,
+        "lowerStat": -11.107,
+        "threshold": 18.456,
+        "baselineMean": -0.21,
+        "baselineStdev": 4.614
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -27.9,
-        "high": 15.2,
-        "projectedMean": -6.4
+        "low": -28.0,
+        "high": 15.1,
+        "projectedMean": -6.5
       },
       "regimeProbabilities": {
-        "bull": 0.2003,
-        "neutral": 0.6112,
-        "bear": 0.1885
+        "bull": 0.201,
+        "neutral": 0.6122,
+        "bear": 0.1868
       },
       "score": 4,
       "action": "AVOID",
@@ -999,7 +999,7 @@
         -6.14,
         -6.11
       ],
-      "updatedAt": 1796733659
+      "updatedAt": 1796779304
     },
     "SMCI": {
       "symbol": "SMCI",
@@ -1019,21 +1019,21 @@
       "distanceFromLow": 6.61,
       "cusum": {
         "status": "no_change",
-        "upperStat": 10.198,
-        "lowerStat": -12.185,
-        "threshold": 24.062,
-        "baselineMean": 0.097,
-        "baselineStdev": 6.016
+        "upperStat": 10.187,
+        "lowerStat": -12.174,
+        "threshold": 24.113,
+        "baselineMean": 0.102,
+        "baselineStdev": 6.028
       },
       "expectedRange": {
         "horizonTradingDays": 21,
-        "low": -27.5,
+        "low": -27.4,
         "high": 28.2,
-        "projectedMean": 0.3
+        "projectedMean": 0.4
       },
       "regimeProbabilities": {
-        "bull": 0.3065,
-        "neutral": 0.6079,
+        "bull": 0.3048,
+        "neutral": 0.6096,
         "bear": 0.0856
       },
       "score": 5,
@@ -1047,7 +1047,7 @@
         -4.35,
         11.24
       ],
-      "updatedAt": 1796733659
+      "updatedAt": 1796779304
     }
   }
 }
