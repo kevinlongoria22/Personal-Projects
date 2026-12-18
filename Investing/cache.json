@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797549416,
+  "generatedAt": 1797579423,
   "groups": {
     "big_tech": [
       "AAPL",
@@ -87,7 +87,7 @@
         0.81,
         -7.45
       ],
-      "updatedAt": 1797549415
+      "updatedAt": 1797579421
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -135,7 +135,7 @@
         0.3,
         -11.45
       ],
-      "updatedAt": 1797549415
+      "updatedAt": 1797579421
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -183,7 +183,7 @@
         -5.14,
         -7.72
       ],
-      "updatedAt": 1797549415
+      "updatedAt": 1797579421
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -231,7 +231,7 @@
         -1.16,
         -3.3
       ],
-      "updatedAt": 1797549415
+      "updatedAt": 1797579421
     },
     "META": {
       "symbol": "META",
@@ -279,7 +279,7 @@
         1.95,
         -0.44
       ],
-      "updatedAt": 1797549415
+      "updatedAt": 1797579421
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -327,7 +327,7 @@
         -17.11,
         -8.19
       ],
-      "updatedAt": 1797549415
+      "updatedAt": 1797579421
     },
     "AMD": {
       "symbol": "AMD",
@@ -375,7 +375,7 @@
         -9.65,
         -0.76
       ],
-      "updatedAt": 1797549415
+      "updatedAt": 1797579422
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -423,7 +423,7 @@
         -8.72,
         12.15
       ],
-      "updatedAt": 1797549415
+      "updatedAt": 1797579422
     },
     "ARM": {
       "symbol": "ARM",
@@ -471,7 +471,7 @@
         -14.51,
         1.96
       ],
-      "updatedAt": 1797549415
+      "updatedAt": 1797579422
     },
     "DELL": {
       "symbol": "DELL",
@@ -519,7 +519,7 @@
         -3.12,
         -12.78
       ],
-      "updatedAt": 1797549415
+      "updatedAt": 1797579422
     },
     "HPQ": {
       "symbol": "HPQ",
@@ -567,7 +567,7 @@
         2.13,
         -12.34
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579422
     },
     "LNVGY": {
       "symbol": "LNVGY",
@@ -615,7 +615,7 @@
         1.75,
         -10.93
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579422
     },
     "MU": {
       "symbol": "MU",
@@ -663,7 +663,7 @@
         -9.08,
         11.74
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579422
     },
     "WDC": {
       "symbol": "WDC",
@@ -711,7 +711,7 @@
         -11.48,
         4.9
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579422
     },
     "STX": {
       "symbol": "STX",
@@ -759,7 +759,7 @@
         -13.45,
         -0.6
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579422
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -807,7 +807,7 @@
         -14.08,
         0.41
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579422
     },
     "NFLX": {
       "symbol": "NFLX",
@@ -855,7 +855,7 @@
         -2.56,
         -1.5
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579422
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -903,7 +903,7 @@
         2.14,
         -3.5
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579423
     },
     "MSTR": {
       "symbol": "MSTR",
@@ -951,7 +951,7 @@
         -24.58,
         -11.86
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579423
     },
     "COIN": {
       "symbol": "COIN",
@@ -999,7 +999,7 @@
         -9.96,
         -8.48
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579423
     },
     "SMCI": {
       "symbol": "SMCI",
@@ -1047,7 +1047,7 @@
         -12.84,
         -5.6
       ],
-      "updatedAt": 1797549416
+      "updatedAt": 1797579423
     }
   }
 }
