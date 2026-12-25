@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798156294,
+  "generatedAt": 1798187126,
   "groups": {
     "big_tech": [
       "AAPL",
@@ -87,7 +87,7 @@
         -7.45,
         4.23
       ],
-      "updatedAt": 1798156292
+      "updatedAt": 1798187123
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -135,7 +135,7 @@
         -11.45,
         8.67
       ],
-      "updatedAt": 1798156292
+      "updatedAt": 1798187123
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -183,7 +183,7 @@
         -7.72,
         10.42
       ],
-      "updatedAt": 1798156292
+      "updatedAt": 1798187123
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -231,7 +231,7 @@
         -3.3,
         8.75
       ],
-      "updatedAt": 1798156292
+      "updatedAt": 1798187123
     },
     "META": {
       "symbol": "META",
@@ -279,7 +279,7 @@
         -0.44,
         11.3
       ],
-      "updatedAt": 1798156292
+      "updatedAt": 1798187123
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -327,7 +327,7 @@
         -8.19,
         13.18
       ],
-      "updatedAt": 1798156292
+      "updatedAt": 1798187123
     },
     "AMD": {
       "symbol": "AMD",
@@ -375,7 +375,7 @@
         -0.76,
         14.39
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187124
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -423,7 +423,7 @@
         12.15,
         11.14
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187124
     },
     "ARM": {
       "symbol": "ARM",
@@ -471,7 +471,7 @@
         1.96,
         19.62
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187124
     },
     "DELL": {
       "symbol": "DELL",
@@ -519,7 +519,7 @@
         -12.78,
         16.9
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187124
     },
     "HPQ": {
       "symbol": "HPQ",
@@ -567,24 +567,24 @@
         -12.34,
         16.24
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187124
     },
     "LNVGY": {
       "symbol": "LNVGY",
       "companyName": "Lenovo Group Limited",
       "group": "pc_makers",
-      "price": 48.82,
+      "price": 48.75,
       "currency": "USD",
-      "dailyMove": 3.94,
-      "weeklyMove": -1.15,
-      "monthlyMove": 10.05,
-      "sixMonthMove": -10.91,
-      "ytdMove": 98.46,
+      "dailyMove": 3.79,
+      "weeklyMove": -1.3,
+      "monthlyMove": 9.9,
+      "sixMonthMove": -11.04,
+      "ytdMove": 98.17,
       "trendStrength": -6.15,
-      "volatility": 4.1,
+      "volatility": 4.09,
       "volPenalty": 12.3,
-      "distanceFromHigh": -47.39,
-      "distanceFromLow": 22.66,
+      "distanceFromHigh": -47.47,
+      "distanceFromLow": 22.49,
       "cusum": {
         "status": "no_change",
         "upperStat": 8.041,
@@ -597,12 +597,12 @@
         "horizonTradingDays": 21,
         "low": -10.5,
         "high": 27.0,
-        "projectedMean": 8.3
+        "projectedMean": 8.2
       },
       "regimeProbabilities": {
-        "bull": 0.3024,
-        "neutral": 0.4891,
-        "bear": 0.2085
+        "bull": 0.3001,
+        "neutral": 0.4896,
+        "bear": 0.2102
       },
       "score": 14,
       "action": "AVOID",
@@ -615,7 +615,7 @@
         -10.93,
         6.64
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187124
     },
     "MU": {
       "symbol": "MU",
@@ -663,7 +663,7 @@
         11.74,
         4.13
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187125
     },
     "WDC": {
       "symbol": "WDC",
@@ -711,7 +711,7 @@
         4.9,
         12.24
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187125
     },
     "STX": {
       "symbol": "STX",
@@ -759,7 +759,7 @@
         -0.6,
         15.32
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187125
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -807,7 +807,7 @@
         0.41,
         7.09
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187125
     },
     "NFLX": {
       "symbol": "NFLX",
@@ -855,7 +855,7 @@
         -1.5,
         7.91
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187125
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -903,7 +903,7 @@
         -3.5,
         15.62
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187125
     },
     "MSTR": {
       "symbol": "MSTR",
@@ -951,7 +951,7 @@
         -11.86,
         8.37
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187125
     },
     "COIN": {
       "symbol": "COIN",
@@ -999,7 +999,7 @@
         -8.48,
         7.51
       ],
-      "updatedAt": 1798156293
+      "updatedAt": 1798187125
     },
     "SMCI": {
       "symbol": "SMCI",
@@ -1047,7 +1047,7 @@
         -5.6,
         23.19
       ],
-      "updatedAt": 1798156294
+      "updatedAt": 1798187126
     }
   }
 }
